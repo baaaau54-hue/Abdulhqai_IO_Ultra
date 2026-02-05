@@ -1,0 +1,8 @@
+{
+  "name": "21UMAS Official Nexus",
+  "description": "نظام تشغيل طبي متقدم لجامعة 21 سبتمبر، مدعوم بالذكاء الاصطناعي للمساعدة السريرية والتعليمية.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
